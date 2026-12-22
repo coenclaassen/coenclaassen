@@ -11,9 +11,9 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@lucide/astro": "1.14.0",
+    "@lucide/astro": "1.95.0",
     "@tailwindcss/vite": "4.1.17",
-    "astro": "6.3.1",
+    "astro": "7.5.3",
     "tailwindcss": "4.1.17"
   },
   "devDependencies": {
